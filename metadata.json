@@ -1,0 +1,6 @@
+{
+  "name": "PARLIAMENTARIAN PRO",
+  "description": "AI-powered smart parliament management, digital legislative governance, electronic voting, and public transparency platform for Rwanda and international parliaments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
